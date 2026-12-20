@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="heroes_student_task:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e2600e73-f2f1-428a-ae1f-38c97f83820f" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.0703725896305026E-262" />
+      <entry key="MS500" value="5.271410448003345E-53" />
+      <entry key="S2" value="8.544336388801394E-14" />
+      <entry key="S5" value="7.064056592963894E-6" />
+      <entry key="S10" value="0.004585003060069877" />
+      <entry key="S30" value="0.5506834501512645" />
+      <entry key="S60" value="2.2904569301171134" />
+      <entry key="M2" value="5.781221284170256" />
+      <entry key="M5" value="14.544847815724133" />
+      <entry key="M10" value="23.927482144745372" />
+      <entry key="M15" value="31.073494315515248" />
+      <entry key="M30" value="51.17092806731744" />
+      <entry key="H1" value="82.26289598698995" />
+      <entry key="H2" value="115.25010741103411" />
+      <entry key="H4" value="140.99408700880863" />
+      <entry key="D1" value="170.08898831715143" />
+      <entry key="W1" value="175.98719228071204" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000089628" />
+      <entry key="S5" value="1.0000680047338217" />
+      <entry key="S10" value="1.0172285556809655" />
+      <entry key="S30" value="1.8378768929027203" />
+      <entry key="S60" value="3.5462616525789237" />
+      <entry key="M2" value="6.379617096573184" />
+      <entry key="M5" value="11.90515506704199" />
+      <entry key="M10" value="17.088287482248514" />
+      <entry key="M15" value="21.690589459595834" />
+      <entry key="M30" value="36.89298963775822" />
+      <entry key="H1" value="60.42503315608934" />
+      <entry key="H2" value="83.33994805025222" />
+      <entry key="H4" value="99.78214249069917" />
+      <entry key="D1" value="117.0708962745743" />
+      <entry key="W1" value="120.428153342947" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.009752582413293843" />
+      <entry key="MS500" value="0.3961174054624846" />
+      <entry key="S2" value="0.7933338431983504" />
+      <entry key="S5" value="0.9116214378664305" />
+      <entry key="S10" value="0.9753433583669755" />
+      <entry key="S30" value="2.34546442230859" />
+      <entry key="S60" value="5.771487795159408" />
+      <entry key="M2" value="12.069743019145486" />
+      <entry key="M5" value="26.346302269660068" />
+      <entry key="M10" value="40.931131448579194" />
+      <entry key="M15" value="52.69278758505823" />
+      <entry key="M30" value="88.00937351096323" />
+      <entry key="H1" value="142.64712229795273" />
+      <entry key="H2" value="198.56300647475044" />
+      <entry key="H4" value="240.76028188156624" />
+      <entry key="D1" value="287.15679603819706" />
+      <entry key="W1" value="296.41489235796433" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="2nO8OYSWlrjJa7p8HKQXsdptp37" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/anton_kreida/job/heros_game/heroes_student_task",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Artifacts",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Delamart\Documents\GitHub\heroes_student_task\src\programs" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.24374.151" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.24374.151" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e2600e73-f2f1-428a-ae1f-38c97f83820f" name="Changes" comment="" />
+      <created>1728832732344</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1728832732344</updated>
+      <workItem from="1728832733355" duration="3827000" />
+      <workItem from="1797777959520" duration="1546000" />
+      <workItem from="1797779820479" duration="12866000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

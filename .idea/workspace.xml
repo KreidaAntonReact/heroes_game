@@ -15,67 +15,70 @@
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="4.0703725896305026E-262" />
-      <entry key="MS500" value="5.271410448003345E-53" />
-      <entry key="S2" value="8.544336388801394E-14" />
-      <entry key="S5" value="7.064056592963894E-6" />
-      <entry key="S10" value="0.004585003060069877" />
-      <entry key="S30" value="0.5506834501512645" />
-      <entry key="S60" value="2.2904569301171134" />
-      <entry key="M2" value="5.781221284170256" />
-      <entry key="M5" value="14.544847815724133" />
-      <entry key="M10" value="23.927482144745372" />
-      <entry key="M15" value="31.073494315515248" />
-      <entry key="M30" value="51.17092806731744" />
-      <entry key="H1" value="82.26289598698995" />
-      <entry key="H2" value="115.25010741103411" />
-      <entry key="H4" value="140.99408700880863" />
-      <entry key="D1" value="170.08898831715143" />
-      <entry key="W1" value="175.98719228071204" />
+      <entry key="MS100" value="1.0941433391275408" />
+      <entry key="MS500" value="1.8117247344469098" />
+      <entry key="S2" value="5.085928039272831" />
+      <entry key="S5" value="13.451750626614729" />
+      <entry key="S10" value="24.09492562593823" />
+      <entry key="S30" value="39.75862606161718" />
+      <entry key="S60" value="45.7610817260097" />
+      <entry key="M2" value="49.261024711173484" />
+      <entry key="M5" value="53.6481400976861" />
+      <entry key="M10" value="61.53528596351627" />
+      <entry key="M15" value="69.04962489289808" />
+      <entry key="M30" value="90.10998007654382" />
+      <entry key="H1" value="123.17136072072785" />
+      <entry key="H2" value="159.47762319299406" />
+      <entry key="H4" value="188.53088375871937" />
+      <entry key="D1" value="221.97375403937048" />
+      <entry key="W1" value="228.8219151555392" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000089628" />
-      <entry key="S5" value="1.0000680047338217" />
-      <entry key="S10" value="1.0172285556809655" />
-      <entry key="S30" value="1.8378768929027203" />
-      <entry key="S60" value="3.5462616525789237" />
-      <entry key="M2" value="6.379617096573184" />
-      <entry key="M5" value="11.90515506704199" />
-      <entry key="M10" value="17.088287482248514" />
-      <entry key="M15" value="21.690589459595834" />
-      <entry key="M30" value="36.89298963775822" />
-      <entry key="H1" value="60.42503315608934" />
-      <entry key="H2" value="83.33994805025222" />
-      <entry key="H4" value="99.78214249069917" />
-      <entry key="D1" value="117.0708962745743" />
-      <entry key="W1" value="120.428153342947" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.5590375444422007E-123" />
+      <entry key="S5" value="7.536542674904797E-50" />
+      <entry key="S10" value="2.7924786281559983E-25" />
+      <entry key="S30" value="1.1944652580162727E-8" />
+      <entry key="S60" value="2.858902393850007E-4" />
+      <entry key="M2" value="0.057280775551967575" />
+      <entry key="M5" value="1.807260543321333" />
+      <entry key="M10" value="6.657963300516362" />
+      <entry key="M15" value="11.5708853742557" />
+      <entry key="M30" value="26.9458239679383" />
+      <entry key="H1" value="51.64053186662909" />
+      <entry key="H2" value="77.04423194054088" />
+      <entry key="H4" value="95.93924071529446" />
+      <entry key="D1" value="116.30708878776068" />
+      <entry key="W1" value="120.31559374842449" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.009752582413293843" />
-      <entry key="MS500" value="0.3961174054624846" />
-      <entry key="S2" value="0.7933338431983504" />
-      <entry key="S5" value="0.9116214378664305" />
-      <entry key="S10" value="0.9753433583669755" />
-      <entry key="S30" value="2.34546442230859" />
-      <entry key="S60" value="5.771487795159408" />
-      <entry key="M2" value="12.069743019145486" />
-      <entry key="M5" value="26.346302269660068" />
-      <entry key="M10" value="40.931131448579194" />
-      <entry key="M15" value="52.69278758505823" />
-      <entry key="M30" value="88.00937351096323" />
-      <entry key="H1" value="142.64712229795273" />
-      <entry key="H2" value="198.56300647475044" />
-      <entry key="H4" value="240.76028188156624" />
-      <entry key="D1" value="287.15679603819706" />
-      <entry key="W1" value="296.41489235796433" />
+      <entry key="MS100" value="0.9903812492664265" />
+      <entry key="MS500" value="1.5886422472963717" />
+      <entry key="S2" value="4.989166554007296" />
+      <entry key="S5" value="13.403614311052607" />
+      <entry key="S10" value="24.066629681686674" />
+      <entry key="S30" value="39.74729207015681" />
+      <entry key="S60" value="45.7553404260804" />
+      <entry key="M2" value="49.31437532285698" />
+      <entry key="M5" value="55.438387359107246" />
+      <entry key="M10" value="68.15963238693462" />
+      <entry key="M15" value="80.58204948084344" />
+      <entry key="M30" value="117.01575180956091" />
+      <entry key="H1" value="174.77691087150137" />
+      <entry key="H2" value="236.49679581099156" />
+      <entry key="H4" value="284.454764194025" />
+      <entry key="D1" value="338.2777699479492" />
+      <entry key="W1" value="349.13705542241286" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -96,6 +99,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "WebServerToolWindowFactoryState": "false",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Users/anton_kreida/job/heros_game/heroes_student_task",
     "node.js.detected.package.eslint": "true",
@@ -132,7 +136,7 @@
       <updated>1728832732344</updated>
       <workItem from="1728832733355" duration="3827000" />
       <workItem from="1797777959520" duration="1546000" />
-      <workItem from="1797779820479" duration="12866000" />
+      <workItem from="1797779820479" duration="13200000" />
     </task>
     <servers />
   </component>

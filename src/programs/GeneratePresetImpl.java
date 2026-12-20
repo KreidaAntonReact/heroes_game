@@ -27,7 +27,7 @@ public class GeneratePresetImpl implements GeneratePreset {
             while (countCurrentType < MAX_UNITS_PER_TYPE && unit.getCost() <= remainingPoint) {
                 String nameUnit = String.format("%s %d", unit.getUnitType(), countCurrentType + 1);
 
-                int cellIndex = cellIndexes.indexOf(armyList.size());
+                int cellIndex = cellIndexes.get(armyList.size());
 
                 int cordX = cellIndex % COMPUTER_COLUMNS;
                 int cordY = cellIndex / COMPUTER_COLUMNS;
@@ -55,8 +55,8 @@ public class GeneratePresetImpl implements GeneratePreset {
             return firstResult;
         }
 
-        double healthWithCostFirst = (double)  u1.getHealth() / u1.getCost();
-        double healthWithCostSecond = (double)  u2.getHealth() / u2.getCost();
+        double healthWithCostFirst = (double) u1.getHealth() / u1.getCost();
+        double healthWithCostSecond = (double) u2.getHealth() / u2.getCost();
 
         return Double.compare(healthWithCostFirst, healthWithCostSecond);
     };

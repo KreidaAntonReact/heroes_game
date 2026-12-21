@@ -14,8 +14,8 @@ public class SimulateBattleImpl implements SimulateBattle {
 
     @Override
     public void simulate(Army playerArmy, Army computerArmy) throws InterruptedException {
-        int countLiveUnitPlayer = countAliveUnits(playerArmy);
-        int countLiveUnitComputer = countAliveUnits(computerArmy);
+        int countLiveUnitPlayer = countUnits(playerArmy);
+        int countLiveUnitComputer = countUnits(computerArmy);
 
         while (countLiveUnitPlayer > 0 && countLiveUnitComputer > 0) {
             List<Unit> listUnitPlayer = sortedAliveUnits(playerArmy);
@@ -77,11 +77,9 @@ public class SimulateBattleImpl implements SimulateBattle {
         return !target.isAlive();
     }
 
-    private int countAliveUnits(Army army) {
-        return (int) army.getUnits()
-                .stream()
-                .filter(Unit::isAlive)
-                .count();
+    private int countUnits(Army army) {
+        return army.getUnits()
+                .size();
     }
 
     private List<Unit> sortedAliveUnits(Army army) {
